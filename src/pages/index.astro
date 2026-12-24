@@ -6,7 +6,7 @@ import Product from "@/components/Product.astro";
 import Founder from "@/components/Founder.astro";
 import { buttonVariants } from "@/components/ui/button";
 import { Image } from "astro:assets";
-import { site, novelos, sealqr } from "@/lib/site";
+import { site, novelos, sealqr, hypershape } from "@/lib/site";
 ---
 
 <Base>
@@ -43,23 +43,28 @@ import { site, novelos, sealqr } from "@/lib/site";
     <Product product={sealqr} />
   </section>
 
-  <!-- Panel 4: two tiles for what comes next. -->
+  <!-- Panel 4: Hypershape. -->
+  <section class="px-3 pb-3" aria-labelledby="hypershape">
+    <Product product={hypershape} />
+  </section>
+
+  <!-- Panel 5: two tiles for what comes next. -->
   <section class="pb-3" aria-labelledby="next">
     <h2 id="next" class="sr-only">Coming next</h2>
     <Tiles />
   </section>
 
-  <!-- Panel 5: the promise in one paragraph. -->
+  <!-- Panel 6: the promise in one paragraph. -->
   <section class="bg-background" aria-labelledby="how">
     <div class="mx-auto max-w-3xl px-5 py-24 text-center sm:py-32">
       <h2 id="how" class="t-panel">Made to last.</h2>
       <p class="t-statement mx-auto mt-6 max-w-2xl text-muted-foreground">
-        NovelOS works offline and keeps your files on your own devices, for one payment. SealQR codes never expire and keep working even if you stop paying.
+        NovelOS works offline and keeps your files on your own devices, for one payment. SealQR codes never expire and keep working even if you stop paying. Hypershape gives you the code of every website you build.
       </p>
     </div>
   </section>
 
-  <!-- Panel 6: founder. -->
+  <!-- Panel 7: founder. -->
   <section class="px-3 pb-3" aria-labelledby="founder">
     <div class="rounded-[28px] bg-panel px-5 py-20 sm:py-24">
       <h2 id="founder" class="sr-only">Founder</h2>

@@ -3,7 +3,7 @@ export const site = {
   tagline: "A Simple Software",
   url: "https://taraxa.studio",
   description:
-    "Taraxa Studio is a software company in Indonesia. We make NovelOS Studio for writers and SealQR for dynamic QR codes, with tools for pixel artists and type designers in progress.",
+    "Taraxa Studio is a software company in Indonesia. We make NovelOS Studio for writers, SealQR for dynamic QR codes, and Hypershape for building websites by voice, with tools for pixel artists and type designers in progress.",
   /** One line under the tagline on the home page. Speaks as a company. */
   intro: "We build focused tools for creative people.",
   email: "hello@taraxa.studio",
@@ -158,6 +158,59 @@ export const sealqr = {
     {
       title: "Scan history",
       body: "Count scans for each code. Free keeps the last 90 days, and Pro keeps them all.",
+    },
+  ],
+  status: "available",
+} as const;
+
+export const hypershape = {
+  name: "Hypershape",
+  slug: "hypershape",
+  url: "https://hypershape.app",
+  logo: "/images/hypershape-logo.webp",
+  short: "The AI web builder you talk to.",
+  description:
+    "Say what you want, point at what to change, and watch your website appear. Publish it for free or take the code with you.",
+  price: {
+    amount: 0,
+    currency: "USD",
+    label: "Free to start",
+    note: "30 free credits, then packs from $10. No subscription.",
+  },
+  pack: { amount: 10, currency: "USD" },
+  platforms: [] as Platform[],
+  features: [
+    {
+      title: "Build by voice",
+      body: "Ask for a menu, a price list, or a whole page in your own words. The AI shows you designs, and you say which one to keep.",
+    },
+    {
+      title: "Use your hands",
+      body: "Your webcam follows your hand. Point to select, pinch to pick, swipe to see the next design, and hold up your palm to stop the AI.",
+    },
+    {
+      title: "Change one thing at a time",
+      body: "Point at a button, a picture, or a line of text and say what to change. The rest of the page stays as it is.",
+    },
+    {
+      title: "Mouse and keyboard too",
+      body: "Drag sections, edit text, and arrange pages and layers by hand. Undo takes back your changes and the AI's.",
+    },
+    {
+      title: "12 templates",
+      body: "Start from a finished website for a restaurant, a plumber, a dentist, a hotel, and more, then change the words, pictures, and colors.",
+    },
+    {
+      title: "Free publishing",
+      body: "Put up to three websites online at a hypershape.app address, with forms that collect messages for you.",
+    },
+    {
+      title: "Take the code with you",
+      body: "Export to 13 formats, including HTML, React, Next.js, Vue, Svelte, WordPress, and Laravel, and host your website where you like.",
+    },
+    {
+      title: "Works with Claude and ChatGPT",
+      body: "Connect the AI you already use and let it edit the page you have open.",
     },
   ],
   status: "available",

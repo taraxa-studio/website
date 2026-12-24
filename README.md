@@ -33,20 +33,20 @@ The site runs on Cloudflare Workers with static assets (Cloudflare folded Pages 
 
 ```
 src/
-  components/      Nav (top brand bar), BottomNav (glass tab bar), Footer, Mark, Icon, Flag, Chevron, Tiles, Product (NovelOS / SealQR panel), Founder, CopyEmail, Dandelion (seed burst)
+  components/      Nav (top brand bar), BottomNav (glass tab bar), Footer, Mark, Icon, Flag, Chevron, Tiles, Product (NovelOS / SealQR / Hypershape panel), Founder, CopyEmail, Dandelion (seed burst)
   layouts/Base.astro   head, SEO meta, JSON-LD, font preload, nav and footer
-  lib/site.ts      names, links, NovelOS and SealQR facts (platforms, features, price), upcoming apps, nav. Edit copy here first.
+  lib/site.ts      names, links, NovelOS, SealQR and Hypershape facts (platforms, features, price), upcoming apps, nav. Edit copy here first.
   pages/           index, work, about, contact, 404
 worker/index.ts    edge entry: www redirect, then static assets
 public/
-  images/          WebP photos (lummi.ai dandelions), NovelOS and SealQR logos, founder avatar, pre-sized to 2x display
+  images/          WebP photos (lummi.ai dandelions), NovelOS, SealQR and Hypershape logos, founder avatar, pre-sized to 2x display
   robots.txt, llms.txt, site.webmanifest, favicons, og.jpg
 ```
 
 ## Notes
 
 - Light only. The palette and type scale follow apple.com and openai.com: white and #f5f5f7 panels, #1d1d1f ink, 56px panel headlines, 28px subheads, 44px pill buttons, 44px translucent nav.
-- Home is a stack of full-bleed panels: hero with an isolated dandelion, NovelOS Studio, SealQR, two product tiles, a photo panel, a statement, the founder.
+- Home is a stack of full-bleed panels: hero with an isolated dandelion, NovelOS Studio, SealQR, Hypershape, two product tiles, a photo panel, a statement, the founder.
 - Navigation is a floating glass tab bar after Telegram's Liquid Glass bottom bar (`BottomNav.astro`): one dark lens sits under the current tab and glides to the next one on click. Astro's `ClientRouter` handles page navigation; the bar and the seed canvas are `transition:persist`, and the lens position is also kept in sessionStorage for hard loads. Hover only darkens a label.
 - Images live in `public/images/` as WebP and are rendered through Astro's `<Image>` with explicit width and height. They are pre-sized to about twice their largest display size, so no build-time processing is needed.
 - The founder avatar has a moving border in the style of ui.aceternity.com/components/moving-border, done in CSS with `offset-path` (a conic fallback where unsupported).
